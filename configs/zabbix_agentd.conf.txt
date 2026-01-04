@@ -1,0 +1,4 @@
+# Configuration de l'agent Linux
+Server=10.0.x.x         # IP Privée de votre Serveur Zabbix
+ServerActive=10.0.x.x   # IP Privée de votre Serveur Zabbix
+Hostname=Linux-Client
